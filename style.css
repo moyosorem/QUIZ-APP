@@ -1,0 +1,53 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.quiz-container {
+  background: white;
+  padding: 20px 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 600px;
+  text-align: center;
+}
+
+.btn-container {
+  margin-top: 20px;
+}
+
+.btn {
+  margin: 5px;
+  padding: 10px 20px;
+  width: 100%;
+  max-width: 300px;
+  cursor: pointer;
+  border: none;
+  background-color: #e0e0e0;
+  transition: 0.3s ease;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background-color: #d0d0d0;
+}
+
+.correct {
+  background-color: #a0e7a0;
+}
+
+.wrong {
+  background-color: #f7a1a1;
+}
+
+#next-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  display: none;
+  cursor: pointer;
+}
